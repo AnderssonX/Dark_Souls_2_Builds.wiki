@@ -1,4 +1,4 @@
-# Welcome to the Dark_Souls_2_Builds wiki!
+# Dark Souls II Builds wiki!
 
 
 ## Potential background colors.
